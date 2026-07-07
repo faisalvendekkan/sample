@@ -1,0 +1,10 @@
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+.env
+*.log
+npm-debug.log*
+.DS_Store
+uploads/*
+!uploads/.gitkeep

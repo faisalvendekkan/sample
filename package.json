@@ -1,0 +1,21 @@
+{
+  "name": "abilix-crm",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Abilix AI CRM & Business Automation Platform",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace backend",
+    "dev:frontend": "npm run dev --workspace frontend",
+    "db:init": "npm run db:init --workspace backend",
+    "db:seed": "npm run db:seed --workspace backend",
+    "build": "npm run build --workspace frontend && npm run build --workspace backend",
+    "start": "npm run start --workspace backend"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
